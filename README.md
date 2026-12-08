@@ -1,4 +1,4 @@
-![Shinn — Full-Stack Web Developer & Network Specialist](./Banner-Gif.png)
+![Shinn — Full-Stack Web Developer & Network Specialist](Banner-GIF.png)
 
 ## Tech stack & tools
 
